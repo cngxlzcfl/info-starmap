@@ -1,18 +1,18 @@
-信息星图 · 2026-12-02 22:27
+信息星图 · 2026-12-03 21:16
 声音：zh-CN-XiaoxiaoNeural
 
-今天是12月2日，这里是信息星图电台。今晚一共点亮了212颗星，来自9个信息源，聚成20件大事。其中情报后台补进了130颗。挑几件最亮的，说给你听。
+今天是12月3日，这里是信息星图电台。今晚一共点亮了214颗星，来自9个信息源，聚成19件大事。其中情报后台补进了131颗。挑几件最亮的，说给你听。
 
-先说第一件。ATProto's private data protocol is now in beta。另外，Repository Is Maintained by the New，等等。
+先说第一件。NSA advises immediate transition to，等等。另外，What to Make of the NSA Advisory。
 
-接着看第二件。JavaScript 框架的人工智能成本。另外，中国首个前沿人工智能出口管制：商务部公告第48号。
+接着看第二件。After a year of tinkering, my factory is，等等。另外，Virgin 工程师 vs Chad SaaS 创始人。
 
-再来一件。CellGemma – Model built to help，等等。另外，您如何找出销售 SaaS 产品的最佳方式？。
+再来一件。科技爱好者周刊：AI 的疯狂造富。另外，科技爱好者周刊：最分心的一年。
 
-还有一件，值得留意。科技爱好者周刊：AI 的疯狂造富。另外，科技爱好者周刊：最分心的一年。
+还有一件，值得留意。派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等。另外，派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等。
 
-最后一件大事。热门中概股美股盘前涨跌互现，小鹏集团跌超4%。另外，美股大型科技股盘前涨跌不一，英伟达跌超1%。
+最后一件大事。Anthropic and OpenAI should release their，等等。另外，Agent harnesses need their eBPF。
 
-除了这几桩大事，今晚还有几颗单独的亮星。Amazon Ergo: A fast, cost-effective，等等。全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，等等。甲骨文启动100亿美元六档美元债券发行。
+除了这几桩大事，今晚还有几颗单独的亮星。Zig gets improved float parser。公务员原来不能编程接私活啊。甲骨文启动100亿美元六档美元债券发行。
 
 今晚就说到这儿。星星已经归档，明天早上七点半，星图再见。晚安。
