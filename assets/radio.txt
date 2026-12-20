@@ -1,18 +1,18 @@
-信息星图 · 2026-12-19 08:03
+信息星图 · 2026-12-20 14:22
 声音：zh-CN-XiaoxiaoNeural
 
-今天是12月19日，这里是信息星图电台。今晚一共点亮了211颗星，来自9个信息源，聚成22件大事。其中情报后台补进了129颗。挑几件最亮的，说给你听。
+今天是12月20日，这里是信息星图电台。今晚一共点亮了211颗星，来自9个信息源，聚成23件大事。其中情报后台补进了129颗。挑几件最亮的，说给你听。
 
-先说第一件。The Future of Libjpeg-Turbo。另外，New versions of CockroachDB are going to，等等。
+先说第一件。JavaScript 框架的人工智能成本。另外，中国首个前沿人工智能出口管制：商务部公告第48号。
 
-接着看第二件。谎言、该死的谎言和人工智能基准。另外，JavaScript 框架的人工智能成本。
+接着看第二件。Virgin 工程师 vs Chad SaaS 创始人。另外，我的 SaaS 实际上正在增长。
 
-再来一件。Virgin 工程师 vs Chad SaaS 创始人。另外，我的 SaaS 实际上正在增长。
+再来一件。Anthropic is becoming one of the greatest，等等。另外，I Reverse-Engineered My TV Remote Just to，等等。
 
 还有一件，值得留意。科技爱好者周刊：Awesome 仓库不再 awesome。另外，科技爱好者周刊：密码学发生了什么事。
 
-最后一件大事。Long Live Anna's Archive。另外，Anna's Archive Torrent Swarm Triage。
+最后一件大事。MIT + NO CLAUDE License。另外，Don't pay Claude API rates。
 
-除了这几桩大事，今晚还有几颗单独的亮星。Gemini Helium。没想到过去一年多老婆一直在和闺蜜蛐蛐我，想离婚了。。甲骨文启动100亿美元六档美元债券发行。
+除了这几桩大事，今晚还有几颗单独的亮星。Tell HN: Opus 5.5 refuses to work on any，等等。大家跑本地模型吗？。甲骨文启动100亿美元六档美元债券发行。
 
 今晚就说到这儿。星星已经归档，明天早上七点半，星图再见。晚安。
